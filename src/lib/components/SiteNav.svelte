@@ -98,7 +98,7 @@
 
 <div
 	class="scroll-shade"
-	style="opacity: {scrollShade * 0.5}"
+	style="opacity: {scrollShade * 0.58}"
 	aria-hidden="true"
 ></div>
 
@@ -254,7 +254,7 @@
 		background: linear-gradient(
 			to bottom,
 			var(--bg) 0%,
-			color-mix(in srgb, var(--bg) 72%, transparent) 42%,
+			color-mix(in srgb, var(--bg) 82%, transparent) 42%,
 			transparent 100%
 		);
 	}

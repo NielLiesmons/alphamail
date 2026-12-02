@@ -260,8 +260,8 @@
 :root[data-theme='light'] {
 	--bg: var(--bg-raw);
 	--ink: var(--ink-raw);
-	--ink66: color-mix(in srgb, var(--ink) 66%, transparent);
-	--ink33: color-mix(in srgb, var(--ink) 33%, transparent);
+	--ink66: color-mix(in srgb, var(--ink) 72%, transparent);
+	--ink33: color-mix(in srgb, var(--ink) 45%, transparent);
 	--fg: var(--ink);
 	--fg-8: color-mix(in srgb, var(--ink) 8%, transparent);
 	--gradient-gray: radial-gradient(
@@ -289,14 +289,14 @@
 	--field-border-focus: color-mix(in srgb, var(--ink-raw) 48%, transparent);
 	--ui-bg: var(--popover);
 	--ui-ink: var(--ink-raw);
-	--ui-ink66: color-mix(in srgb, var(--ink-raw) 66%, transparent);
+	--ui-ink66: color-mix(in srgb, var(--ink-raw) 72%, transparent);
 	--ui-hairline: color-mix(in srgb, var(--ink-raw) 14%, transparent);
 	--carousel-veil: 0.22;
 	--carousel-veil-near: 0.12;
 	--theme-bg: var(--bg-raw);
 	--theme-ink: var(--ink-raw);
-	--theme-ink66: color-mix(in srgb, var(--ink-raw) 66%, transparent);
-	--theme-ink33: color-mix(in srgb, var(--ink-raw) 33%, transparent);
+	--theme-ink66: color-mix(in srgb, var(--ink-raw) 72%, transparent);
+	--theme-ink33: color-mix(in srgb, var(--ink-raw) 45%, transparent);
 	--theme-surface: color-mix(in srgb, var(--ink-raw) 5%, var(--bg-raw));
 	--theme-field-bg: var(--bg-raw);
 	--theme-field-border: color-mix(in srgb, var(--ink-raw) 16%, transparent);

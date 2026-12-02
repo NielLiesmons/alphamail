@@ -243,12 +243,14 @@
 		width: 100%;
 		max-width: 100%;
 		overflow: hidden;
-		/* Elevated vs page --bg — never frosted page color */
-		background: var(--modal-bg);
+		/* Glass panel — strong backdrop blur for readable modal content (not just scrim). */
+		background: var(--glass-panel, var(--modal-bg));
 		/* Recess fields against the sheet, not the page */
 		--field-bg: var(--field-on-elevated);
-		border: 1px solid var(--hairline);
+		border: 1px solid var(--glass-border, var(--hairline));
 		box-shadow: 0 16px 48px var(--shadow-strong);
+		backdrop-filter: blur(var(--glass-blur, 22px)) saturate(1.2);
+		-webkit-backdrop-filter: blur(var(--glass-blur, 22px)) saturate(1.2);
 		will-change: transform;
 		contain: layout paint;
 	}

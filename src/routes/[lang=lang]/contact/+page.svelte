@@ -12,7 +12,7 @@
 	function onSubmit(e) {
 		e.preventDefault();
 		const body = [`Name: ${name}`, `Email: ${email}`, '', message].join('\n');
-		window.location.href = `mailto:${site.email}?subject=${encodeURIComponent('Space — Alpha Mail')}&body=${encodeURIComponent(body)}`;
+		window.location.href = `mailto:${site.email}?subject=${encodeURIComponent('Space - Alpha Mail')}&body=${encodeURIComponent(body)}`;
 	}
 </script>
 

@@ -1,5 +1,5 @@
 <script>
-	/** Fancy Alpha mark — colored SVG (not masked). */
+	/** Fancy Alpha mark - colored SVG (not masked). */
 	let { size = 28, className = '' } = $props();
 
 	const height = size;

@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * Hero panel — Bley frame heights; Collaborate On + cycling topic pill over chat mock.
+	 * Hero panel - Bley frame heights; Collaborate On + cycling topic pill over chat mock.
 	 */
 	import HeroTopicPill from './HeroTopicPill.svelte';
 	import HeroChatPreview from './HeroChatPreview.svelte';
@@ -44,7 +44,7 @@
 		isolation: isolate;
 		z-index: 1;
 		width: 100%;
-		/* Bley: stable svh band with fixed desktop sizes — not full-screen */
+		/* Bley: stable svh band with fixed desktop sizes - not full-screen */
 		height: 82svh;
 		min-height: 520px;
 		max-height: 760px;
@@ -132,7 +132,7 @@
 		-webkit-text-fill-color: transparent;
 	}
 
-	/* Zapstore hero title recipe — graydient + blurple-light */
+	/* Zapstore hero title recipe - graydient + blurple-light */
 	.lead-a {
 		background-image: var(--gradient-gray);
 	}

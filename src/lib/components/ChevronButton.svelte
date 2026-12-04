@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * Edge / carousel control — same glass chrome as Admin ChromeActionButton
+	 * Edge / carousel control - same glass chrome as Admin ChromeActionButton
 	 * (mobile 44 round: --glass fill + --glass-shine stroke).
 	 */
 	import { ChevronLeft, ChevronRight } from '$lib/components/icons';
@@ -52,7 +52,7 @@
 	}
 
 	.chevron.muted {
-		/* Same glass chrome — only the glyph quietens on photo edges. */
+		/* Same glass chrome - only the glyph quietens on photo edges. */
 		color: color-mix(in srgb, var(--fg, var(--ink)) 55%, transparent);
 	}
 

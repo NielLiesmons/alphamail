@@ -14,7 +14,7 @@
 
 	let open = $state(false);
 	let settingsOpen = $state(false);
-	/** 0..1 — fades in over the first ~20px of scroll */
+	/** 0..1 - fades in over the first ~20px of scroll */
 	let scrollShade = $state(0);
 	/** @type {HTMLDivElement | undefined} */
 	let settingsWrap = $state();
@@ -441,7 +441,7 @@
 		display: flex;
 		flex-direction: column;
 		align-items: stretch;
-		/* No horizontal pad here — settings dividers bleed to the panel edge */
+		/* No horizontal pad here - settings dividers bleed to the panel edge */
 		padding: 0;
 	}
 
@@ -591,7 +591,7 @@
 			display: flex;
 			justify-content: space-between;
 			gap: 1rem;
-			/* Match left inset — settings chip already clears the end-cap */
+			/* Match left inset - settings chip already clears the end-cap */
 			padding: 0 12px;
 			height: var(--nav-h);
 			min-height: var(--nav-h);

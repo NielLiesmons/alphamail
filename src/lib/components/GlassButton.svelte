@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * Secondary CTA — shared @alpha/ui glass (same as Alpha Team).
+	 * Secondary CTA - shared @alpha/ui glass (same as Alpha Team).
 	 */
 	import GlassButton from '@alpha/ui/GlassButton.svelte';
 

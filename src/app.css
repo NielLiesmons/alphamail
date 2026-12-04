@@ -1,4 +1,4 @@
-/* Niel — Alpha design system (Bley shell, brand knobs)
+/* Niel - Alpha design system (Bley shell, brand knobs)
    See spec/guidelines/DESIGN_SYSTEM.md */
 
 /* Variable Inter so display weight 650 matches Zapstore (discrete 700 was too heavy) */
@@ -25,7 +25,7 @@
 	--accent-2-66: color-mix(in srgb, var(--accent-2) 66%, transparent);
 	--gradient-accent-1: radial-gradient(circle at top left, #5c5fff 0%, #4542ff 100%);
 	--gradient-accent-1-hover: radial-gradient(circle at top left, #4245ff 0%, #2c29ff 100%);
-	/* Zapstore hero title gradients — light uses ink→purple so text stays legible */
+	/* Zapstore hero title gradients - light uses ink→purple so text stays legible */
 	--gradient-gray: radial-gradient(
 		circle at top left,
 		var(--ink-raw) 0%,
@@ -34,12 +34,12 @@
 	--gradient-blurple-light: radial-gradient(circle at top left, #8b88ff 0%, #5c5fff 100%);
 
 	/*
-	 * Poles — match Alpha Team / Niel near-grayscale recipe.
+	 * Poles - match Alpha Team / Niel near-grayscale recipe.
 	 */
 	--ink-raw: #121212;
 	--bg-raw: #f8f8f8;
 
-	/* Active theme pair (light default) — dark flips poles only */
+	/* Active theme pair (light default) - dark flips poles only */
 	--bg: var(--bg-raw);
 	--ink: var(--ink-raw);
 	--ink66: color-mix(in srgb, var(--ink) 66%, transparent);
@@ -52,7 +52,7 @@
 	 */
 	--hairline: color-mix(in srgb, var(--ink-raw) 14%, transparent);
 	--surface: color-mix(in srgb, var(--ink-raw) 5%, var(--bg));
-	/* Frosted panels (nav) — page bg at reduced opacity + blur */
+	/* Frosted panels (nav) - page bg at reduced opacity + blur */
 	--glass: color-mix(in srgb, var(--bg) 88%, transparent);
 	--glass-blur: 22px;
 	/* fg aliases so shared @alpha/ui Button tokens resolve on the site */
@@ -74,7 +74,7 @@
 	--button-active-scale: 0.97;
 	--button-shine-size: 100px;
 	--button-shine-blur: 20px;
-	/* Soft specular stroke — match Admin CTA / top-bar glass */
+	/* Soft specular stroke - match Admin CTA / top-bar glass */
 	--glass-shine: linear-gradient(
 		135deg,
 		color-mix(in srgb, #fff 68%, transparent) 0%,
@@ -82,14 +82,14 @@
 		color-mix(in srgb, var(--ink) 8%, transparent) 55%,
 		color-mix(in srgb, var(--ink) 22%, transparent) 100%
 	);
-	/* Elevated solid panels — dropdowns, modals, selected seg chips */
+	/* Elevated solid panels - dropdowns, modals, selected seg chips */
 	--popover: color-mix(in srgb, white 72%, var(--bg));
 	--modal-bg: var(--popover);
 	/* Page fields = page bg; modals/menus use --field-on-elevated */
 	--field-bg: var(--bg);
 	--field-on-elevated: color-mix(in srgb, var(--ink-raw) 11%, var(--popover));
 	/*
-	 * Site-theme chrome (pills, close, chat) — tracks --popover; survives .on-media
+	 * Site-theme chrome (pills, close, chat) - tracks --popover; survives .on-media
 	 * so light elevated chips stay readable on dark photo overlays.
 	 */
 	--ui-bg: var(--popover);
@@ -115,7 +115,7 @@
 	/* Hero 8px from screen; nav another 8px inward (= 16px from screen) */
 	--hero-inset: 8px;
 	--nav-inset: 16px;
-	/* Fixed bar height — collapsed pill radius = half of this */
+	/* Fixed bar height - collapsed pill radius = half of this */
 	--nav-h: 52px;
 	/* Hero corners concentric with collapsed nav pill: (nav-h/2) + inset gap */
 	--radius-hero: calc((var(--nav-h) / 2) + (var(--nav-inset) - var(--hero-inset)));
@@ -123,13 +123,13 @@
 	--nav-radius-open: calc(var(--radius-hero) - (var(--nav-inset) - var(--hero-inset)));
 	/* Clear the floating pill on inner pages */
 	--page-top: 8rem;
-	/* Scrim/shadow always from broken black pole — same in light & dark */
+	/* Scrim/shadow always from broken black pole - same in light & dark */
 	--scrim: color-mix(in srgb, var(--ink-raw) 48%, transparent);
 	--shadow: color-mix(in srgb, var(--ink-raw) 22%, transparent);
 	--shadow-strong: color-mix(in srgb, var(--ink-raw) 32%, transparent);
 	--ease: cubic-bezier(0.22, 1, 0.36, 1);
 	--border-base: 1px;
-	/* Carousel side-card wash — light stays subtle so photos remain visible */
+	/* Carousel side-card wash - light stays subtle so photos remain visible */
 	--carousel-veil: 0.22;
 	--carousel-veil-near: 0.12;
 	/*
@@ -323,7 +323,7 @@
 }
 
 html {
-	/* Smooth scroll only on real pointers — on touch it fights momentum and causes jumps */
+	/* Smooth scroll only on real pointers - on touch it fights momentum and causes jumps */
 	-webkit-text-size-adjust: 100%;
 }
 
@@ -350,7 +350,7 @@ body {
 }
 
 /*
- * Photo overlay chrome — always dark-mode poles (light type, black fades),
+ * Photo overlay chrome - always dark-mode poles (light type, black fades),
  * even when the site theme is light. Put on hero frames, moment tiles, etc.
  */
 .on-media {
@@ -372,11 +372,11 @@ body {
 		color-mix(in srgb, var(--fg) 8%, transparent) 55%,
 		color-mix(in srgb, var(--fg) 28%, transparent) 100%
 	);
-	/* Fields stay on --theme-* via .site-fields — not remapped here */
+	/* Fields stay on --theme-* via .site-fields - not remapped here */
 }
 
 /*
- * Forms / inputs inside photo heroes — site theme (light or dark), not overlay poles.
+ * Forms / inputs inside photo heroes - site theme (light or dark), not overlay poles.
  */
 .site-fields {
 	--bg: var(--theme-bg);
@@ -445,7 +445,7 @@ h3 {
 }
 
 /*
- * Shared inputs — one border, strengthen on focus (no outline ring).
+ * Shared inputs - one border, strengthen on focus (no outline ring).
  * Use .field-control on text inputs / textareas; .field-shell for pill+button rows.
  */
 .field-label {
@@ -528,7 +528,7 @@ textarea.field-control {
 	font-weight: 500;
 }
 
-/* Zapstore landing display scale — weight 650 (not 700) */
+/* Zapstore landing display scale - weight 650 (not 700) */
 .display-hero {
 	font-family: var(--font-display);
 	font-weight: 650;

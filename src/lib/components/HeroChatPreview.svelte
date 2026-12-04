@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * Hero chat mock — composed from @alpha/ui ChatBubble / FeedEntityPanel / ChatComposer.
+	 * Hero chat mock - composed from @alpha/ui ChatBubble / FeedEntityPanel / ChatComposer.
 	 */
 	import { fade } from 'svelte/transition';
 	import ChatBubble from '@alpha/ui/ChatBubble.svelte';

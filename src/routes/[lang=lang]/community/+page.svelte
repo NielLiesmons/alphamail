@@ -5,7 +5,7 @@
 	import { t } from '$lib/i18n';
 
 	onMount(() => {
-		// Soft handoff — marketing path kept for old links; app lives on the subdomain.
+		// Soft handoff - marketing path kept for old links; app lives on the subdomain.
 		window.location.replace(site.communityUrl);
 	});
 </script>

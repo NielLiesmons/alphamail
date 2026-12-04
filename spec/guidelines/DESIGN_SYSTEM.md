@@ -1,4 +1,4 @@
-# Alpha Mail — Design System
+# Alpha Mail - Design System
 
 Same foundation as `niel` / `bley` (Zapstore-aligned). JS/Svelte only.
 
@@ -6,7 +6,7 @@ Same foundation as `niel` / `bley` (Zapstore-aligned). JS/Svelte only.
 |-------|----------|
 | Theme | Light + dark flip `--bg` / `--ink` |
 | Accent | Whisper only (checks / selection); CTA fill may tint lightly |
-| CTAs | `@alpha/ui` `PrimaryButton` / `GlassButton` — glass-shine stroke, pointer highlight, scale |
+| CTAs | `@alpha/ui` `PrimaryButton` / `GlassButton` - glass-shine stroke, pointer highlight, scale |
 | Body | Inter |
 | Display | Ovo, heavy |
 | Landing | Centered |

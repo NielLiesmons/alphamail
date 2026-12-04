@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * Rounded image hero — same top inset as landing VideoHero.
+	 * Rounded image hero - same top inset as landing VideoHero.
 	 * Default: bottom-aligned, fixed-height title + description over a fade.
 	 * grow=true (Contact): content-sized frame; spacer clears the floating nav
 	 * so title/form never sit under the pill and the top band shows the bg.

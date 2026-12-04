@@ -10,7 +10,7 @@ const KEYS = {
 
 /** @returns {Locale} */
 function initialLocale() {
-	// URL (/fr|/en) is the source of truth — layout calls setLocale from the path.
+	// URL (/fr|/en) is the source of truth - layout calls setLocale from the path.
 	return 'en';
 }
 

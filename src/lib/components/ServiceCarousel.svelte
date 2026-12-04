@@ -215,7 +215,7 @@
 		inset: 0;
 		border-radius: inherit;
 		background: var(--bg);
-		/* Wash toward page bg — strength from --carousel-veil* (softer in light) */
+		/* Wash toward page bg - strength from --carousel-veil* (softer in light) */
 		opacity: var(--carousel-veil);
 		pointer-events: none;
 		transition: opacity 0.42s var(--ease);

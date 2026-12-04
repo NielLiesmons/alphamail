@@ -1,15 +1,15 @@
 # alphamail.xyz
 
-Marketing site for **Alpha** — Spaces for groups and SMBs (Mail, Drive, Chat, Projects).
+Marketing site for **Alpha** - Spaces for groups and SMBs (Mail, Drive, Chat, Projects).
 
-Alpha = private Drive + Mail + Chat on your domain — open protocols, self-hostable where it matters.
+Alpha = private Drive + Mail + Chat on your domain - open protocols, self-hostable where it matters.
 
 ## Stack
 
 | Layer | Tech |
 |-------|------|
 | App | SvelteKit static + Bun |
-| UI | `@alpha/ui` (vendored) — shared tokens / chrome with Team |
+| UI | `@alpha/ui` (vendored) - shared tokens / chrome with Team |
 | i18n | FR / EN routes |
 | Deploy | Caddy + rsync / GitHub Actions |
 

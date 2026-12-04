@@ -33,7 +33,7 @@
 
 	let scrollLockHeld = false;
 
-	/** Softer than cubicOut at the end — tall sheets read less abrupt. */
+	/** Softer than cubicOut at the end - tall sheets read less abrupt. */
 	function easeSheet(t) {
 		return 1 - Math.pow(1 - t, 4);
 	}
@@ -209,7 +209,7 @@
 	.scrim {
 		position: absolute;
 		inset: 0;
-		/* Fixed dark — never theme --ink (light in dark mode) */
+		/* Fixed dark - never theme --ink (light in dark mode) */
 		background: var(--scrim);
 		backdrop-filter: blur(6px);
 		-webkit-backdrop-filter: blur(6px);
@@ -226,7 +226,7 @@
 		align-items: flex-end;
 	}
 
-	/* center → desktop centered, mobile bottom — CSS owns layout so JS can't desync */
+	/* center → desktop centered, mobile bottom - CSS owns layout so JS can't desync */
 	.align-center {
 		align-items: center;
 	}
@@ -243,7 +243,7 @@
 		width: 100%;
 		max-width: 100%;
 		overflow: hidden;
-		/* Glass panel — strong backdrop blur for readable modal content (not just scrim). */
+		/* Glass panel - strong backdrop blur for readable modal content (not just scrim). */
 		background: var(--glass-panel, var(--modal-bg));
 		/* Recess fields against the sheet, not the page */
 		--field-bg: var(--field-on-elevated);

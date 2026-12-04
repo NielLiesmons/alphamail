@@ -1,6 +1,6 @@
 <script>
 	/**
-	 * `/` fallback for local preview — production should redirect to `/en`.
+	 * `/` fallback for local preview - production should redirect to `/en`.
 	 */
 	import { browser } from '$app/environment';
 	import { goto } from '$app/navigation';

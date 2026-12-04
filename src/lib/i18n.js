@@ -142,7 +142,7 @@ const dict = {
 			{
 				title: 'Lettres, quand vous voulez',
 				description:
-					'Lettres et actus sous votre toit. Privé par défaut - public sur décision.'
+					'Lettres et actus sous votre toit. Privé par défaut. Public sur décision.'
 			},
 			{
 				title: 'Forum pour les membres',
@@ -215,7 +215,7 @@ const dict = {
 		communitySub:
 			'Lettres, fils, actus et voix des membres sous votre toit. Plus que des posts: la couche publique du Space.',
 		communityCta: 'Ouvrir Community',
-		communitySoon: 'Community vit sur son propre sous-domaine - une app forum, pas une page marketing.',
+		communitySoon: 'Community vit sur son propre sous-domaine. Une app forum, pas une page marketing.',
 		howTitle: 'Un Space, votre domaine',
 		howSub:
 			'Des comptes pour de vraies personnes. Admin est un rôle, pas une boîte partagée. Vous invitez avec un QR.',
@@ -294,7 +294,7 @@ const dict = {
 					hue: 265,
 					meta: 'venue.co',
 					title: 'To: Ops · Re: Venue deposit',
-					body: 'Hi - can you confirm the deposit transfer before Friday? Thanks so much.',
+					body: 'Hi. Can you confirm the deposit transfer before Friday? Thanks so much.',
 					when: '09:14'
 				},
 				{
@@ -399,7 +399,7 @@ const dict = {
 			{
 				title: 'Letters, when you choose',
 				description:
-					'Letters and updates under your roof. Private by default - public on purpose.'
+					'Letters and updates under your roof. Private by default. Public on purpose.'
 			},
 			{
 				title: 'Forum for members',
@@ -472,7 +472,7 @@ const dict = {
 		communitySub:
 			'Letters, threads, updates, and member voices under your roof. More than posts: a living public layer for the Space.',
 		communityCta: 'Open Community',
-		communitySoon: 'Community lives on its own subdomain - a forum app, not a marketing page.',
+		communitySoon: 'Community lives on its own subdomain. A forum app, not a marketing page.',
 		howTitle: 'One Space, your domain',
 		howSub:
 			'Accounts are real people. Admin is a role, not a shared inbox. Invite with a QR.',
